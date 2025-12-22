@@ -1,4 +1,16 @@
+# Virtual environment
 daisuke/
-# Python cache files
+pyvenv.cfg
+Lib/
+Include/
+Scripts/
+
+# Python cache
 __pycache__/
 *.pyc
+*.pyo
+
+# OS / Editor files
+.vscode/
+.DS_Store
+Thumbs.db

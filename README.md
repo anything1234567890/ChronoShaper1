@@ -52,8 +52,8 @@ Each level introduces new mechanics built on top of a custom physics system.
 git clone https://github.com/YourUsername/ChronoShaper1.git
 pip install pygame
 
-##Run LEVEL 1
+<h3>Run LEVEL 1</h3>
 python main.py
 
-##RUN LEVEL 2(Work in Progress)
+<h3>RUN LEVEL 2(Work in Progress)</h3>
 python main1.py
